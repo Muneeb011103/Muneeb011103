@@ -65,8 +65,8 @@
 
 <div align="center">
 
-[![kronos-mtf-v3](https://github-readme-stats.vercel.app/api/pin/?username=Muneeb011103&repo=kronos-mtf-v3&theme=tokyonight&hide_border=true)](https://github.com/Muneeb011103/kronos-mtf-v3)
-[![claude-pool](https://github-readme-stats.vercel.app/api/pin/?username=Muneeb011103&repo=claude-pool&theme=tokyonight&hide_border=true)](https://github.com/Muneeb011103/claude-pool)
+[![kronos-mtf-v3](https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Muneeb011103&repo=kronos-mtf-v3&theme=tokyonight&hide_border=true)](https://github.com/Muneeb011103/kronos-mtf-v3)
+[![claude-pool](https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Muneeb011103&repo=claude-pool&theme=tokyonight&hide_border=true)](https://github.com/Muneeb011103/claude-pool)
 
 </div>
 
@@ -86,7 +86,7 @@
 
 <div align="center">
 
-![Muneeb's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Muneeb011103&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muneeb011103&layout=compact&theme=tokyonight&hide_border=true)
+![Muneeb's GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=Muneeb011103&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Muneeb011103&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
