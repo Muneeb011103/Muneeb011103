@@ -49,11 +49,11 @@
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 **Architecture, Creative & Agentic Engineering**
-![System Architecture](https://img.shields.io/badge/System_Architecture-0F172A?style=flat-square)
-![AI Agents](https://img.shields.io/badge/AI_Agents_%26_MCP-111827?style=flat-square)
+![System Architecture](assets/badges/system-architecture.svg)
+![AI Agents](assets/badges/ai-agents-mcp.svg)
 ![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Motion Design](https://img.shields.io/badge/Motion_Design-7C3AED?style=flat-square)
-![Quant ML](https://img.shields.io/badge/Quant_Time--Series-059669?style=flat-square)
+![Motion Design](assets/badges/motion-design.svg)
+![Quant ML](assets/badges/quant-timeseries.svg)
 
 ---
 
