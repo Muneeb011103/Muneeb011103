@@ -12,7 +12,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muneeb-ur-rehman-khan-niazi-1418043b3/)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Muneeb011103)
-[![Flagship Research](https://img.shields.io/badge/-Kronos--MTF%20v3-22C55E?style=for-the-badge&logo=pytorch&logoColor=white)](https://github.com/Muneeb011103/kronos-mtf-v3)
+[![Flagship Research](https://img.shields.io/badge/Kronos--MTF_v3-22C55E?style=for-the-badge&logo=pytorch&logoColor=white)](https://github.com/Muneeb011103/kronos-mtf-v3)
 
 </div>
 
@@ -49,11 +49,11 @@
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 **Architecture, Creative & Agentic Engineering**
-![System Architecture](https://img.shields.io/badge/-System%20Architecture-0F172A?style=flat-square&logo=diagramsdotnet&logoColor=38BDF8)
-![AI Agents](https://img.shields.io/badge/-AI%20Agents%20%26%20MCP-111827?style=flat-square&logo=anthropic&logoColor=white)
+![System Architecture](https://img.shields.io/badge/System_Architecture-0F172A?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents_%26_MCP-111827?style=flat-square)
 ![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Motion Design](https://img.shields.io/badge/-Motion%20Design-7C3AED?style=flat-square&logo=framer&logoColor=white)
-![Quant ML](https://img.shields.io/badge/-Quant%20Time--Series-059669?style=flat-square)
+![Motion Design](https://img.shields.io/badge/Motion_Design-7C3AED?style=flat-square)
+![Quant ML](https://img.shields.io/badge/Quant_Time--Series-059669?style=flat-square)
 
 ---
 
