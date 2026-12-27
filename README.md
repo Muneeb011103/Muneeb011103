@@ -12,7 +12,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muneeb-ur-rehman-khan-niazi-1418043b3/)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Muneeb011103)
-[![Flagship Research](https://img.shields.io/badge/Kronos--MTF_v3-22C55E?style=for-the-badge&logo=pytorch&logoColor=white)](https://github.com/Muneeb011103/kronos-mtf-v3)
+[![Flagship Research](assets/badges/kronos-mtf-v3.svg)](https://github.com/Muneeb011103/kronos-mtf-v3)
 
 </div>
 
